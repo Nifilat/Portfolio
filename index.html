@@ -3,10 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Oluwanifemi Latunde — full-stack software engineer working in Go, Python, and React/Next.js."
+    />
 
     <!--=============== FAVICON ===============-->
     <link rel="shortcut icon" href="/assets/img/fav.png" type="image/x-icon" />
-    <!--====================  REMIXICONS ====================-->
+
+    <!--==================== REMIXICONS ====================-->
     <link
       href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css"
       rel="stylesheet"
@@ -31,12 +36,11 @@
             <li class="nav__item">
               <a href="#about" class="nav__link"> About </a>
             </li>
-
             <li class="nav__item">
-              <a href="#services" class="nav__link"> Services </a>
+              <a href="#work" class="nav__link"> Work </a>
             </li>
             <li class="nav__item">
-              <a href="#projects" class="nav__link"> Projects </a>
+              <a href="#skills" class="nav__link"> Skills </a>
             </li>
             <li class="nav__item">
               <a href="#contact" class="nav__link"> Contact </a>
@@ -67,18 +71,26 @@
 
               <h1 class="home__title">Oluwanifemi Latunde</h1>
 
-              <h3 class="home__education">Front-end Developer</h3>
+              <h3 class="home__education">Full-Stack Software Engineer</h3>
 
               <p class="home__description">
-                I specialize in crafting captivating and responsive web
-                interfaces. With a keen eye for design and a focus on user
-                experience, I bring ideas to life by creating seamless and
-                engaging web experiences.
+                I'm a full-stack developer working across Go, Python, and
+                JavaScript/TypeScript. Most recently I built backend
+                infrastructure — card issuance, KYC, wallets — for a fintech
+                company, and I build frontends in React and Next.js when a
+                project needs both ends done well.
               </p>
-              <a href="#contact" class="button">
-                Let's Talk
-                <i class="uil uil-message nav_icon button__icon"></i>
-              </a>
+
+              <div class="home__buttons">
+                <a href="#work" class="button">See my work</a>
+                <a
+                  href="assets/CV/Oluwanifemi_Latunde_CV.pdf"
+                  class="button button--outline"
+                  download
+                >
+                  Download CV
+                </a>
+              </div>
             </div>
 
             <div class="home__social">
@@ -105,14 +117,6 @@
               >
                 <i class="ri-twitter-fill"></i>
               </a>
-
-              <!-- <a
-                href="https://dribbble.com/Latunde"
-                target="_blank"
-                class="home__social-link"
-              >
-                <i class="fa-brands fa-dribbble"></i>
-              </a> -->
             </div>
           </div>
           <div class="home__image">
@@ -123,19 +127,19 @@
             >
               <mask id="maskBlob" mask-type="alpha">
                 <path
-                  d="M263 47.1782C270.426 42.891 279.574 42.891 287 47.1782L501.157 
-                 170.822C508.583 175.109 513.157 183.032 513.157 191.606V438.894C513.157 
-                 447.468 508.583 455.391 501.157 459.678L287 583.322C279.574 587.609 270.426 
-                 587.609 263 583.322L48.843 459.678C41.4174 455.391 36.843 447.468 36.843 
+                  d="M263 47.1782C270.426 42.891 279.574 42.891 287 47.1782L501.157
+                 170.822C508.583 175.109 513.157 183.032 513.157 191.606V438.894C513.157
+                 447.468 508.583 455.391 501.157 459.678L287 583.322C279.574 587.609 270.426
+                 587.609 263 583.322L48.843 459.678C41.4174 455.391 36.843 447.468 36.843
                  438.894V191.606C36.843 183.032 41.4174 175.109 48.843 170.822L263 47.1782Z"
                 />
               </mask>
               <g mask="url(#maskBlob)">
                 <path
-                  d="M263 47.1782C270.426 42.891 279.574 42.891 287 47.1782L501.157 
-                 170.822C508.583 175.109 513.157 183.032 513.157 191.606V438.894C513.157 
-                 447.468 508.583 455.391 501.157 459.678L287 583.322C279.574 587.609 270.426 
-                 587.609 263 583.322L48.843 459.678C41.4174 455.391 36.843 447.468 36.843 
+                  d="M263 47.1782C270.426 42.891 279.574 42.891 287 47.1782L501.157
+                 170.822C508.583 175.109 513.157 183.032 513.157 191.606V438.894C513.157
+                 447.468 508.583 455.391 501.157 459.678L287 583.322C279.574 587.609 270.426
+                 587.609 263 583.322L48.843 459.678C41.4174 455.391 36.843 447.468 36.843
                  438.894V191.606C36.843 183.032 41.4174 175.109 48.843 170.822L263 47.1782Z"
                 />
 
@@ -169,7 +173,6 @@
                   />
                 </pattern>
 
-                <!-- Insert your profile (recommended size: 640 x 940) -->
                 <image
                   class="home__img"
                   id="imageBlob"
@@ -180,13 +183,6 @@
               </defs>
             </svg>
           </div>
-
-          <!-- <div class="home__scroll">
-            <a href="#about" class="home__scroll-button button--flex">
-              <i class="fa-solid fa-arrow-down home__scroll-arrow"></i>
-              <span class="home__scroll-name">Scroll down</span>
-            </a>
-          </div> -->
         </div>
       </section>
 
@@ -199,8 +195,18 @@
             <h2 class="section__title">About Me</h2>
 
             <p class="about__description">
-              A web developer who is proficient in many different web
-              technologies and has substantial UI/UX design experience.
+              I started out studying Food Technology, taught myself to code,
+              and have spent the last three years shipping production
+              systems across the stack — Go and Python (Django, FastAPI) on
+              the backend, JavaScript/TypeScript with React and Next.js on
+              the frontend.
+            </p>
+
+            <p class="about__description">
+              I care about getting the unglamorous parts right: schema
+              design, idempotency, error handling, audit trails — the
+              things that don't show up in a demo but matter once something
+              is handling real money or real users.
             </p>
 
             <a href="#contact" class="button">Contact Me</a>
@@ -215,10 +221,10 @@
             >
               <mask id="maskBorder" mask-type="alpha">
                 <path
-                  d="M263 48.1782C270.426 43.891 279.574 43.891 287 48.1782L501.157 
-                 171.822C508.583 176.109 513.157 184.032 513.157 192.606V439.894C513.157 
-                 448.468 508.583 456.391 501.157 460.678L287 584.322C279.574 588.609 
-                 270.426 588.609 263 584.322L48.843 460.678C41.4174 456.391 36.843 448.468 36.843 
+                  d="M263 48.1782C270.426 43.891 279.574 43.891 287 48.1782L501.157
+                 171.822C508.583 176.109 513.157 184.032 513.157 192.606V439.894C513.157
+                 448.468 508.583 456.391 501.157 460.678L287 584.322C279.574 588.609
+                 270.426 588.609 263 584.322L48.843 460.678C41.4174 456.391 36.843 448.468 36.843
                  439.894V192.606C36.843 184.032 41.4174 176.109 48.843 171.822L263 48.1782Z"
                   fill="black"
                 />
@@ -227,10 +233,10 @@
                 <rect x="37" width="476" height="630" fill="url(#pattern2)" />
 
                 <path
-                  d="M285 51.6423L499.157 175.286C505.345 178.859 509.157 185.461 509.157 
-                 192.606V439.894C509.157 447.039 505.345 453.641 499.157 457.214L285 
-                 580.858C278.812 584.43 271.188 584.43 265 580.858L50.843 457.214C44.655 453.641 
-                 40.843 447.039 40.843 439.894V192.606C40.843 185.461 44.655 178.859 50.843 
+                  d="M285 51.6423L499.157 175.286C505.345 178.859 509.157 185.461 509.157
+                 192.606V439.894C509.157 447.039 505.345 453.641 499.157 457.214L285
+                 580.858C278.812 584.43 271.188 584.43 265 580.858L50.843 457.214C44.655 453.641
+                 40.843 447.039 40.843 439.894V192.606C40.843 185.461 44.655 178.859 50.843
                  175.286L265 51.6423C271.188 48.0697 278.812 48.0696 285 51.6423Z"
                   stroke="black"
                   stroke-width="10"
@@ -264,52 +270,15 @@
                   />
                 </pattern>
 
-                <!-- Insert your profile (recommended size: 640 x 940) -->
                 <image
                   class="about__img"
                   id="imageBorder"
                   width="720"
                   height="900"
-                  href="/assets//img/perfil.png"
+                  href="/assets/img/perfil.png"
                 />
               </defs>
             </svg>
-          </div>
-        </div>
-      </section>
-
-      <!--==================== SKILLS ====================-->
-      <section class="skills section" id="">
-        <div class="skills__container container grid">
-          <div class="skills__data">
-            <h3 class="section__subtitle">Favorite <span>Skills</span></h3>
-
-            <h2 class="section__title">My Skills</h2>
-
-            <p class="skills__description">
-              Allow me to present a comprehensive overview of the skills I
-              possess and the capabilities I bring to project development
-              tailored specifically for your needs.
-            </p>
-
-            <a href="#projects" class="button">See Projects</a>
-          </div>
-
-          <div class="skills__content">
-            <ol class="skills__group">
-              <li class="skills__item">HTML & CSS</li>
-              <li class="skills__item">JavaScript</li>
-              <li class="skills__item">Bootsrap</li>
-              <li class="skills__item">TailwindCSS</li>
-              <li class="skills__item">React (NextJS)</li>
-              <li class="skills__item">Python</li>
-            </ol>
-
-            <ol class="skills__group" start="6">
-              <li class="skills__item">Git & GitHub</li>
-              <li class="skills__item">Figma</li>
-              <li class="skills__item">Firebase</li>
-            </ol>
           </div>
         </div>
       </section>
@@ -322,164 +291,142 @@
 
         <div class="qualification__container container">
           <div class="qualification__tabs">
-            <div class="qualification__button button--flex qualification__active" data-target="#education">
-              <i class="ri-graduation-cap-line qualification__icon"></i>
-              Education
-            </div>
-        
-            <div class="qualification__button button--flex" data-target="#work">
+            <div
+              class="qualification__button button--flex qualification__active"
+              data-target="#work-history"
+            >
               <i class="ri-briefcase-2-line qualification__icon"></i>
               Work Experience
             </div>
+
+            <div class="qualification__button button--flex" data-target="#education">
+              <i class="ri-graduation-cap-line qualification__icon"></i>
+              Education
+            </div>
           </div>
-        
+
           <div class="qualification__sections">
-            <!--==================== QUALIFICATION CONTENT 1 ====================-->
-            <div class="qualification__content qualification__active" data-content id="education">
-              <!--==================== QUALIFICATION 1 ====================-->
+            <!--==================== WORK HISTORY ====================-->
+            <div
+              class="qualification__content qualification__active"
+              data-content
+              id="work-history"
+            >
               <div class="qualification__data">
                 <div>
-                  <h3 class="qualification__title">Food Technology</h3>
+                  <h3 class="qualification__title">Software Engineer</h3>
+                  <span class="qualification__subtitle">Fintech Company</span>
+                  <div class="qualification__calender">
+                    <i class="ri-calendar-2-line"></i>
+                    Aug 2025 - Aug 2026
+                  </div>
+                </div>
+
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
+                </div>
+              </div>
+
+              <div class="qualification__data">
+                <div></div>
+
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
+                </div>
+
+                <div>
+                  <h3 class="qualification__title">Software Developer (Contract)</h3>
+                  <span class="qualification__subtitle">SpiCodeX</span>
+                  <div class="qualification__calender">
+                    <i class="ri-calendar-2-line"></i>
+                    Nov 2024 - Jan 2025
+                  </div>
+                </div>
+              </div>
+
+              <div class="qualification__data">
+                <div>
+                  <h3 class="qualification__title">Backend Developer, Intern</h3>
+                  <span class="qualification__subtitle">HNG</span>
+                  <div class="qualification__calender">
+                    <i class="ri-calendar-2-line"></i>
+                    Jun 2024 - Sep 2024
+                  </div>
+                </div>
+
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
+                </div>
+              </div>
+
+              <div class="qualification__data">
+                <div></div>
+
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
+                </div>
+
+                <div>
+                  <h3 class="qualification__title">Frontend Developer</h3>
+                  <span class="qualification__subtitle">FarstCart</span>
+                  <div class="qualification__calender">
+                    <i class="ri-calendar-2-line"></i>
+                    Jul 2023 - May 2024
+                  </div>
+                </div>
+              </div>
+
+              <div class="qualification__data">
+                <div>
+                  <h3 class="qualification__title">Software Developer</h3>
+                  <span class="qualification__subtitle">Co.Lab</span>
+                  <div class="qualification__calender">
+                    <i class="ri-calendar-2-line"></i>
+                    Mar 2023 - May 2023
+                  </div>
+                </div>
+
+                <div>
+                  <span class="qualification__rounder"></span>
+                </div>
+              </div>
+            </div>
+
+            <!--==================== EDUCATION ====================-->
+            <div class="qualification__content" data-content id="education">
+              <div class="qualification__data">
+                <div>
+                  <h3 class="qualification__title">BSc Food Technology</h3>
                   <span class="qualification__subtitle">University of Ibadan</span>
                   <div class="qualification__calender">
                     <i class="ri-calendar-2-line"></i>
                     2018 - 2024
                   </div>
                 </div>
-        
+
                 <div>
                   <span class="qualification__rounder"></span>
                   <span class="qualification__line"></span>
                 </div>
               </div>
-        
-              <!--==================== QUALIFICATION 2 ====================-->
+
               <div class="qualification__data">
                 <div></div>
-        
+
                 <div>
                   <span class="qualification__rounder"></span>
-                  <span class="qualification__line"></span>
                 </div>
-        
+
                 <div>
-                  <h3 class="qualification__title">Fullstack developement</h3>
-                  <span class="qualification__subtitle">Zuri Team & Ingressive 4 Good</span>
-                  <div class="qualification__calender">
-                    <i class="ri-calendar-2-line"></i>
-                    May 2022 - August 2022
-                  </div>
-                </div>
-              </div>
-        
-              <!--==================== QUALIFICATION 3 ====================-->
-              <div class="qualification__data">
-                <div>
-                  <h3 class="qualification__title">Web development</h3>
+                  <h3 class="qualification__title">Web Foundations</h3>
                   <span class="qualification__subtitle">Kibo School</span>
                   <div class="qualification__calender">
                     <i class="ri-calendar-2-line"></i>
-                    Mar 2022 - June 2022
-                  </div>
-                </div>
-        
-                <div>
-                  <span class="qualification__rounder"></span>
-                  <span class="qualification__line"></span>
-                </div>
-              </div>
-        
-              <!--==================== QUALIFICATION 4 ====================-->
-              <div class="qualification__data">
-                <div></div>
-        
-                <div>
-                  <span class="qualification__rounder"></span>
-                  <!-- <span class="qualification__line"></span> -->
-                </div>
-        
-                <div>
-                  <h3 class="qualification__title">UI/UX design</h3>
-                  <span class="qualification__subtitle">Geneza school of design</span>
-                  <div class="qualification__calender">
-                    <i class="ri-calendar-2-line"></i>
-                    Mar 2022 - May 2022
-                  </div>
-                </div>
-              </div>
-            </div>
-        
-            <!--==================== QUALIFICATION CONTENT 2 ====================-->
-            <div class="qualification__content" data-content id="work">
-              <!--==================== QUALIFICATION 1 ====================-->
-              <div class="qualification__data">
-                <div>
-                  <h3 class="qualification__title">Web Developer</h3>
-                  <span class="qualification__subtitle">OESON - Indore, India</span>
-                  <div class="qualification__calender">
-                    <i class="ri-calendar-2-line"></i>
-                    Mar 2022 - May 2022
-                  </div>
-                </div>
-        
-                <div>
-                  <span class="qualification__rounder"></span>
-                  <span class="qualification__line"></span>
-                </div>
-              </div>
-        
-              <!--==================== QUALIFICATION 2 ====================-->
-              <div class="qualification__data">
-                <div></div>
-        
-                <div>
-                  <span class="qualification__rounder"></span>
-                  <span class="qualification__line"></span>
-                </div>
-        
-                <div>
-                  <h3 class="qualification__title">Software Developer</h3>
-                  <span class="qualification__subtitle">Co.Lab - Remote</span>
-                  <div class="qualification__calender">
-                    <i class="ri-calendar-2-line"></i>
-                    September 2022 - November 2022, <br />
-                    March 2023 - May 2023
-                  </div>
-                </div>
-              </div>
-        
-              <!--==================== QUALIFICATION 3 ====================-->
-              <div class="qualification__data">
-                <div>
-                  <h3 class="qualification__title">Frontend Developer</h3>
-                  <span class="qualification__subtitle">FarstCart - Remote</span>
-                  <div class="qualification__calender">
-                    <i class="ri-calendar-2-line"></i>
-                    July 2023 - May 2024
-                  </div>
-                </div>
-        
-                <div>
-                  <span class="qualification__rounder"></span>
-                  <span class="qualification__line"></span>
-                </div>
-              </div>
-        
-              <!--==================== QUALIFICATION 4 ====================-->
-              <div class="qualification__data">
-                <div></div>
-        
-                <div>
-                  <span class="qualification__rounder"></span>
-                  <!-- <span class="qualification__line"></span> -->
-                </div>
-        
-                <div>
-                  <h3 class="qualification__title">Backend Developer</h3>
-                  <span class="qualification__subtitle">SpiCodeX - Remote</span>
-                  <div class="qualification__calender">
-                    <i class="ri-calendar-2-line"></i>
-                    November 2024 - December 2024
+                    2022
                   </div>
                 </div>
               </div>
@@ -488,380 +435,143 @@
         </div>
       </section>
 
-      <!--==================== SERVICES ====================-->
-      <section class="services section" id="services">
-        <h3 class="section__subtitle">My <span>Services</span></h3>
+      <!--==================== WORK / CASE STUDIES ====================-->
+      <section class="work section" id="work">
+        <h3 class="section__subtitle">My <span>Work</span></h3>
 
-        <h2 class="section__title">What I Do</h2>
+        <h2 class="section__title">What I've Built</h2>
 
-        <div class="services__container container grid">
-          <article class="services__card">
-            <i class="ri-layout-3-line services__icon"></i>
-            <h2 class="services__title">Front-end Developer</h2>
+        <p class="work__intro">
+          Most of what I've built recently lives inside private fintech and
+          client codebases, so here's what I actually did rather than live
+          demo links.
+        </p>
 
-            <p class="services__description">
-              I develop new user-facing features. I structure and design web
-              pages. I build reusable codes. I also optimize page loading time.
+        <div class="work__container container grid">
+          <article class="work__card">
+            <span class="work__label">Fintech Company</span>
+            <div class="work__header">
+              <h3 class="work__title">Card &amp; wallet infrastructure</h3>
+            </div>
+            <p class="work__description">
+              End-to-end card issuance and lifecycle management for a
+              multi-currency payments platform, plus the compliance and
+              liquidity tooling around it.
             </p>
+            <ul class="work__list">
+              <li>KYC state machine with enforced transitions and an admin audit trail</li>
+              <li>Compliance-gated freeze/unfreeze controls with atomic lien updates</li>
+              <li>Liquidity alerting job with configurable Slack thresholds</li>
+            </ul>
+            <p class="work__stack"><span>Stack:</span> Go, PostgreSQL, MongoDB, Redis, RabbitMQ</p>
           </article>
 
-          <article class="services__card">
-            <i class="ri-code-s-slash-line services__icon"></i>
-            <h2 class="services__title">Backend Developer</h2>
-
-            <p class="services__description">
-              I integrate user-facing elements developed by front-end developers
-              with server side logic. I build reusable code and libraries for
-              future use. I optimize the application for maximum speed and
-              scalability. I also implement security and data protection.
+          <article class="work__card">
+            <span class="work__label">Social &middot; SpiCodeX</span>
+            <div class="work__header">
+              <h3 class="work__title">Bondyt booking &amp; content system</h3>
+            </div>
+            <p class="work__description">
+              Core engagement features for a social dating platform — booking
+              logic, user-generated content, and account recovery.
             </p>
+            <ul class="work__list">
+              <li>Date-booking system — 45% increase in confirmed matches</li>
+              <li>Reels &amp; comments system — 50% increase in daily active users</li>
+              <li>Password reset flow — 40% better recovery success</li>
+            </ul>
+            <p class="work__stack"><span>Stack:</span> FastAPI, Python, Redis, PostgreSQL</p>
           </article>
 
-          <!-- <article class="services__card">
-            <i class="ri-pantone-line services__icon"></i>
-            <h2 class="services__title">UI/UX Designer</h2>
-
-            <p class="services__description">
-              I create beautiful user interfaces for apps or websites. I create
-              prototypes for new product ideas I conduct user research I also
-              optimize existing user interface designs
+          <article class="work__card">
+            <span class="work__label">AI tooling &middot; HNG / Tifi</span>
+            <div class="work__header">
+              <h3 class="work__title">Thumbnail generation pipeline</h3>
+            </div>
+            <p class="work__description">
+              A video-processing feature for an AI video suite (podcast and
+              PDF summarizers, talking avatars) that generates preview
+              thumbnails automatically.
             </p>
-          </article> -->
-        </div>
-      </section>
-
-      <!--==================== PROJECTS ====================-->
-
-      <section class="projects section" id="projects">
-        <!-- <h3 class="section__subtitle">My <span>Jobs</span></h3> -->
-
-        <h2 class="section__title">RECENT PROJECTS</h2>
-
-        <div class="projects__container container grid">
-          <!-- <article class="projects__card">
-            <img
-              src="/assets/img/portfolio1.png"
-              alt="projects image"
-              class="projects__img"
-            />
-
-            <div class="projects__modal">
-              <span class="projects__subtitle">Design</span>
-
-              <h2 class="projects__title">Netflix Mobile</h2>
-
-              <a
-                href="https://dribbble.com/shots/18740269-Netflix-Redesign?new_shot_upload=true&utm_source=Clipboard_Shot&utm_campaign=Latunde&utm_content=Netflix%20Redesign&utm_medium=Social_Share&utm_source=Clipboard_Shot&utm_campaign=Latunde&utm_content=Netflix%20Redesign&utm_medium=Social_Share"
-                class="projects__button"
-                target="_blank"
-                >Visit Project <i class="ri-external-link-line"></i
-              ></a>
-            </div>
-          </article> -->
-
-          <article class="projects__card">
-            <img
-              src="/assets/img/portfolio2.png"
-              alt="projects image"
-              class="projects__img"
-            />
-
-            <div class="projects__modal">
-              <span class="projects__subtitle">Web</span>
-
-              <h2 class="projects__title">HerTech</h2>
-
-              <a
-                href="https://symphonious-kringle-53d6c6.netlify.app"
-                target="_blank"
-                class="projects__button"
-                >Visit Project <i class="ri-external-link-line"></i
-              ></a>
-            </div>
+            <ul class="work__list">
+              <li>Built with FFmpeg on a Celery/RabbitMQ task pipeline</li>
+              <li>Cut manual thumbnail processing time by 80%</li>
+              <li>Also shipped a real-time analytics dashboard API for 500+ users</li>
+            </ul>
+            <p class="work__stack"><span>Stack:</span> FastAPI, ffmpeg, Celery, PostgreSQL</p>
           </article>
 
-
-          <article class="projects__card">
-            <img
-              src="/assets/img/portfolio4.png"
-              alt="projects image"
-              class="projects__img"
-            />
-
-            <div class="projects__modal">
-              <span class="projects__subtitle">Web</span>
-
-              <h2 class="projects__title">Celebrare</h2>
-
-              <a
-                href="https://celebrare-cln.netlify.app/"
-                target="_blank"
-                class="projects__button"
-                >Visit Project <i class="ri-external-link-line"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="projects__card">
-            <img
-              src="/assets/img/portfolio5.png"
-              alt="projects image"
-              class="projects__img"
-            />
-
-            <div class="projects__modal">
-              <span class="projects__subtitle">Web</span>
-
-              <h2 class="projects__title">QR Code Component</h2>
-
-              <a
-                href="https://qr-component-234.netlify.app/"
-                target="_blank"
-                class="projects__button"
-                >Visit Project <i class="ri-external-link-line"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="projects__card">
-            <img
-              src="/assets/img/portfolio6.png"
-              alt="projects image"
-              class="projects__img"
-            />
-
-            <div class="projects__modal">
-              <span class="projects__subtitle">Web</span>
-
-              <h2 class="projects__title">Wabi Sabi</h2>
-
-              <a
-                href="https://wabi-sabi.vercel.app/"
-                target="_blank"
-                class="projects__button"
-                >Visit Project <i class="ri-external-link-line"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="projects__card">
-            <img
-              src="/assets/img/portfolio7.png"
-              alt="projects image"
-              class="projects__img"
-            />
-
-            <div class="projects__modal">
-              <span class="projects__subtitle">Web</span>
-
-              <h2 class="projects__title">Auth Wikki</h2>
-
-              <a
-                href="https://auth-wiki-team-1-project-iota.vercel.app/"
-                target="_blank"
-                class="projects__button"
-                >Visit Project <i class="ri-external-link-line"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="projects__card">
-            <img
-              src="/assets/img/portfolio8.png"
-              alt="projects image"
-              class="projects__img"
-            />
-
-            <div class="projects__modal">
-              <span class="projects__subtitle">Web</span>
-
-              <h2 class="projects__title">Festa</h2>
-
-              <a
-                href="https://festa-frontend.vercel.app/"
-                class="projects__button"
-                >Visit Project <i class="ri-external-link-line"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="projects__card">
-            <img
-              src="/assets/img/portfolio9.png"
-              alt="projects image"
-              class="projects__img"
-            />
-
-            <div class="projects__modal">
-              <span class="projects__subtitle">Web</span>
-
-              <h2 class="projects__title">FarstCart</h2>
-
-              <a
-                href="https://www.farstcart.com/"
-                class="projects__button"
-                target="_blank"
-                >Visit Project <i class="ri-external-link-line"></i
-              ></a>
-            </div>
-          </article>
-
-          <article class="projects__card">
-            <img
-              src="/assets/img/portfolio10.png"
-              alt="projects image"
-              class="projects__img"
-            />
-
-            <div class="projects__modal">
-              <span class="projects__subtitle">Web</span>
-
-              <h2 class="projects__title">BookStack</h2>
-
+          <article class="work__card">
+            <span class="work__label">Personal project</span>
+            <div class="work__header">
+              <h3 class="work__title">BookStack</h3>
               <a
                 href="https://bookstack-cyan.vercel.app/"
-                class="projects__button"
                 target="_blank"
-                >Visit Project <i class="ri-external-link-line"></i
+                class="work__link"
+                >Visit <i class="ri-external-link-line"></i
               ></a>
             </div>
+            <p class="work__description">
+              A book recommendation app that curates personalized reading
+              suggestions, built solo end-to-end.
+            </p>
+            <ul class="work__list">
+              <li>Responsive, accessible React + Tailwind CSS frontend</li>
+              <li>Django/PostgreSQL API powering dynamic recommendations</li>
+            </ul>
+            <p class="work__stack">
+              <span>Stack:</span> React, Tailwind CSS, Django, PostgreSQL &middot;
+              <a href="https://bookstack-be.vercel.app/api/books/" target="_blank">API</a>
+            </p>
           </article>
+        </div>
 
-          <article class="projects__card">
-            <img
-              src="/assets/img/portfolio11.png"
-              alt="BookStack Backend API"
-              class="projects__img"
-            />
-
-            <div class="projects__modal">
-              <span class="projects__subtitle">Backend</span>
-
-              <h2 class="projects__title">BookStack API</h2>
-
-              <a
-                href="https://bookstack-be.vercel.app/api/books/"
-                class="projects__button"
-                target="_blank"
-                >Visit API <i class="ri-external-link-line"></i
-              ></a>
-            </div>
-          </article>
-
-          <!-- Add Arrows -->
-          <div class="swiper-button-next">
-            <i class="uil uil-angle-right-b swiper-portfolio-icon"></i>
-          </div>
-          <div class="swiper-button-prev">
-            <i class="uil uil-angle-left-b swiper-portfolio-icon"></i>
-          </div>
+        <div class="work__more">
+          <a href="projects.html" class="work__more-link"
+            >See more of my earlier projects <i class="ri-arrow-right-line"></i
+          ></a>
         </div>
       </section>
 
-      <!--==================== TESTIMONIAL ====================-->
-      <!-- <section class="testimonial section">
-        <h2 class="section__title">Testimonials</h2>
-        <span class="section__subtitle">My client and teammates feedback</span>
+      <!--==================== SKILLS ====================-->
+      <section class="skills section" id="skills">
+        <h3 class="section__subtitle">Favorite <span>Skills</span></h3>
 
-        <div class="testimonial__container container swiper-container">
-          <div class="swiper-wrapper"> -->
-      <!--==================== TESTIMONIAL 1 ====================-->
-      <!-- <div class="testimonial__content swiper-slide">
-              <div class="testimonial__data">
-                <div class="testimonial__header">
-                  <img
-                    src="assets/images/Testimonial1.png"
-                    alt="testimonial_image"
-                    class="testimonial__img"
-                  />
+        <h2 class="section__title">My Skills</h2>
 
-                  <div>
-                    <h3 class="testimonial__name">Mitchelin Aghware</h3>
-                    <span class="testimonial__client">Team Mate</span>
-                  </div>
-                </div>
+        <div class="skills__container container grid">
+          <div>
+            <h3 class="skills__group-title">Languages &amp; Frameworks</h3>
+            <ol class="skills__list">
+              <li class="skills__item">Go (Gin)</li>
+              <li class="skills__item">Python (Django, FastAPI, Flask)</li>
+              <li class="skills__item">TypeScript / JavaScript</li>
+              <li class="skills__item">React.js &amp; Next.js</li>
+            </ol>
+          </div>
 
-                <div>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                </div>
-              </div>
+          <div>
+            <h3 class="skills__group-title">Databases &amp; Infra</h3>
+            <ol class="skills__list">
+              <li class="skills__item">PostgreSQL, MySQL, MongoDB</li>
+              <li class="skills__item">Redis &amp; RabbitMQ</li>
+              <li class="skills__item">AWS &amp; Docker</li>
+              <li class="skills__item">Nomad</li>
+            </ol>
+          </div>
 
-              <p class="testimonial__description">
-                She is a goal and result oriented person. It was really exciting
-                working with her, she is an excellent team player.
-              </p>
-            </div> -->
-
-      <!--==================== TESTIMONIAL 2 ====================-->
-      <!-- <div class="testimonial__content swiper-slide">
-              <div class="testimonial__data">
-                <div class="testimonial__header">
-                  <img
-                    src="assets/images/Testimonial2.webp"
-                    alt="testimonial_image"
-                    class="testimonial__img"
-                  />
-
-                  <div>
-                    <h3 class="testimonial__name">Nischay Chandra</h3>
-                    <span class="testimonial__client">Coach/Client</span>
-                  </div>
-                </div>
-
-                <div>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                </div>
-              </div>
-
-              <p class="testimonial__description">
-                She is a goal and result oriented person. All tasks assigned
-                were completed timely in an orderly fashion. She wrote efficient
-                code and met up with deadlines.
-              </p>
-            </div> -->
-
-      <!--==================== TESTIMONIAL 3 ====================-->
-      <!-- <div class="testimonial__content swiper-slide">
-              <div class="testimonial__data">
-                <div class="testimonial__header">
-                  <img
-                    src="assets/images/Testimonial3.png"
-                    alt="testimonial_image"
-                    class="testimonial__img"
-                  />
-
-                  <div>
-                    <h3 class="testimonial__name">Oluwatowo Rosanwo</h3>
-                    <span class="testimonial__client">Coach</span>
-                  </div>
-                </div>
-
-                <div>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                  <i class="uil uil-star testimonial__icon-star"></i>
-                </div>
-              </div>
-
-              <p class="testimonial__description">
-                She is an excellent person to have on your team. She takes
-                corrections easily and picks up concepts fast. A great team
-                player also.
-              </p>
-            </div> -->
-      <!-- </div>
+          <div>
+            <h3 class="skills__group-title">Tools &amp; Practices</h3>
+            <ol class="skills__list">
+              <li class="skills__item">Git &amp; GitHub</li>
+              <li class="skills__item">New Relic &amp; Sentry</li>
+              <li class="skills__item">REST APIs, event-driven architecture</li>
+              <li class="skills__item">CI/CD, idempotency</li>
+            </ol>
+          </div>
         </div>
-      </section> -->
+      </section>
 
       <!--==================== CONTACT ME ====================-->
       <section class="contact section" id="contact">
@@ -870,25 +580,14 @@
         <h2 class="section__title">Contact Me</h2>
 
         <div class="contact__container container grid">
-          <!-- <div>
+          <div>
             <div class="contact__information">
-              <i class="uil uil-phone contact__icon"></i>
-
-              <div>
-                <h3 class="contact__title">Phone Number</h3>
-                <a href="tel:+234802-815-1195" class="contact__subtitle"
-                  >802-815-1195</a
-                >
-              </div>
-            </div>
-
-            <div class="contact__information">
-              <i class="uil uil-envelope contact__icon"></i>
+              <i class="ri-mail-line contact__icon"></i>
 
               <div>
                 <h3 class="contact__title">Email</h3>
                 <a
-                  href="mailto: latunde.nifemi2016@gmail.com"
+                  href="mailto:latunde.nifemi2016@gmail.com"
                   class="contact__subtitle"
                   >latunde.nifemi2016@gmail.com</a
                 >
@@ -896,16 +595,30 @@
             </div>
 
             <div class="contact__information">
-              <i class="uil uil-map-marker contact__icon"></i>
+              <i class="ri-map-pin-line contact__icon"></i>
 
               <div>
                 <h3 class="contact__title">Location</h3>
                 <address>
-                  <span class="contact__subtitle">Lagos - Nigeria</span>
+                  <span class="contact__subtitle">Lagos, Nigeria</span>
                 </address>
               </div>
             </div>
-          </div> -->
+
+            <div class="contact__information">
+              <i class="ri-github-fill contact__icon"></i>
+
+              <div>
+                <h3 class="contact__title">GitHub</h3>
+                <a
+                  href="https://github.com/Nifilat"
+                  target="_blank"
+                  class="contact__subtitle"
+                  >github.com/Nifilat</a
+                >
+              </div>
+            </div>
+          </div>
 
           <form action="" class="contact__form" id="contact-form">
             <div class="contact__group">
@@ -950,20 +663,8 @@
       <div class="footer__container container grid">
         <div>
           <h1 class="footer__title">Oluwanifemi <span>Latunde</span></h1>
-          <h2 class="footer__subtitle">Front-end Developer</h2>
+          <h2 class="footer__subtitle">Full-Stack Software Engineer</h2>
         </div>
-
-        <!-- <ul class="footer__links">
-          <li>
-            <a href="#services" class="footer__link">Services</a>
-          </li>
-          <li>
-            <a href="#projects" class="footer__link">Projects</a>
-          </li>
-          <li>
-            <a href="#contact" class="footer__link">Contact</a>
-          </li>
-        </ul> -->
 
         <div class="footer__socials">
           <a
@@ -971,7 +672,7 @@
             target="_blank"
             class="footer__social-link"
           >
-            <i class="ri-twitter-line"></i>
+            <i class="ri-twitter-fill"></i>
           </a>
           <a
             href="https://www.linkedin.com/in/latunde-oluwanifemi-/"
@@ -990,7 +691,7 @@
         </div>
 
         <span class="footer__copy"
-          >&copy; Oluwanifemi. All rights reserved</span
+          >&copy; <span id="year"></span> Oluwanifemi. All rights reserved</span
         >
       </div>
     </footer>

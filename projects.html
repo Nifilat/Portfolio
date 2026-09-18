@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Earlier personal and freelance frontend projects by Oluwanifemi Latunde."
+    />
+
+    <!--=============== FAVICON ===============-->
+    <link rel="shortcut icon" href="/assets/img/fav.png" type="image/x-icon" />
+
+    <!--==================== REMIXICONS ====================-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <!--==================== CSS ====================-->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+
+    <title>More Projects - Oluwanifemi Latunde</title>
+  </head>
+  <body>
+    <!--==================== HEADER ====================-->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="index.html" class="nav__logo"> Oluwanifemi <span>Latunde</span> </a>
+
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="index.html#home" class="nav__link"> Home </a>
+            </li>
+            <li class="nav__item">
+              <a href="index.html#about" class="nav__link"> About </a>
+            </li>
+            <li class="nav__item">
+              <a href="index.html#work" class="nav__link"> Work </a>
+            </li>
+            <li class="nav__item">
+              <a href="index.html#skills" class="nav__link"> Skills </a>
+            </li>
+            <li class="nav__item">
+              <a href="index.html#contact" class="nav__link"> Contact </a>
+            </li>
+          </ul>
+
+          <!-- Close button -->
+          <div class="nav__close" id="nav-close">
+            <i class="ri-close-line"></i>
+          </div>
+        </div>
+
+        <!-- Toggle button -->
+        <div class="nav__toggle" id="nav-toggle">
+          <i class="ri-menu-line"></i>
+        </div>
+      </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+      <section class="section" id="more-projects" style="padding-top: 8rem">
+        <div class="container">
+          <a href="index.html#work" class="back-link"
+            ><i class="ri-arrow-left-line"></i> Back to home</a
+          >
+        </div>
+
+        <h3 class="section__subtitle">Earlier <span>Work</span></h3>
+        <h2 class="section__title">More Projects</h2>
+
+        <p class="work__intro">
+          Smaller personal and freelance frontend projects from earlier on —
+          most were built to practice a specific pattern or ship a client MVP
+          quickly.
+        </p>
+
+        <div class="projects__container container grid">
+          <article class="projects__card">
+            <img
+              src="/assets/img/portfolio4.png"
+              alt="Celebrare project screenshot"
+              class="projects__img"
+            />
+
+            <div class="projects__modal">
+              <span class="projects__subtitle">Web</span>
+              <h2 class="projects__title">Celebrare</h2>
+              <a
+                href="https://celebrare-cln.netlify.app/"
+                class="projects__button"
+                target="_blank"
+                >Visit Project <i class="ri-external-link-line"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="projects__card">
+            <img
+              src="/assets/img/portfolio6.png"
+              alt="Wabi Sabi project screenshot"
+              class="projects__img"
+            />
+
+            <div class="projects__modal">
+              <span class="projects__subtitle">Web</span>
+              <h2 class="projects__title">Wabi Sabi</h2>
+              <a
+                href="https://wabi-sabi.vercel.app/"
+                class="projects__button"
+                target="_blank"
+                >Visit Project <i class="ri-external-link-line"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="projects__card">
+            <img
+              src="/assets/img/portfolio7.png"
+              alt="Auth Wikki project screenshot"
+              class="projects__img"
+            />
+
+            <div class="projects__modal">
+              <span class="projects__subtitle">Web</span>
+              <h2 class="projects__title">Auth Wikki</h2>
+              <a
+                href="https://auth-wiki-team-1-project-iota.vercel.app/"
+                class="projects__button"
+                target="_blank"
+                >Visit Project <i class="ri-external-link-line"></i
+              ></a>
+            </div>
+          </article>
+
+          <article class="projects__card">
+            <img
+              src="/assets/img/portfolio8.png"
+              alt="Festa project screenshot"
+              class="projects__img"
+            />
+
+            <div class="projects__modal">
+              <span class="projects__subtitle">Web</span>
+              <h2 class="projects__title">Festa</h2>
+              <a
+                href="https://festa-frontend.vercel.app/"
+                class="projects__button"
+                target="_blank"
+                >Visit Project <i class="ri-external-link-line"></i
+              ></a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+      <div class="footer__container container grid">
+        <div>
+          <h1 class="footer__title">Oluwanifemi <span>Latunde</span></h1>
+          <h2 class="footer__subtitle">Full-Stack Software Engineer</h2>
+        </div>
+
+        <div class="footer__socials">
+          <a
+            href="https://twitter.com/thithhy"
+            target="_blank"
+            class="footer__social-link"
+          >
+            <i class="ri-twitter-fill"></i>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/latunde-oluwanifemi-/"
+            target="_blank"
+            class="footer__social-link"
+          >
+            <i class="ri-linkedin-fill"></i>
+          </a>
+          <a
+            href="https://github.com/Nifilat"
+            target="_blank"
+            class="footer__social-link"
+          >
+            <i class="ri-github-fill"></i>
+          </a>
+        </div>
+
+        <span class="footer__copy"
+          >&copy; <span id="year"></span> Oluwanifemi. All rights reserved</span
+        >
+      </div>
+    </footer>
+
+    <!--========== SCROLL UP ==========-->
+    <a href="#" class="scrollup" id="scroll-up">
+      <i class="ri-arrow-up-line"></i>
+    </a>
+
+    <!--=============== SCROLLREVEAL ===============-->
+    <script src="assets/js/scrollreveal.min.js"></script>
+
+    <!--==================== MAIN JS ====================-->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
