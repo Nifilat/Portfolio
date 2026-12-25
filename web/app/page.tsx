@@ -3,6 +3,7 @@ import { earlier, edutech, graph, links, projects } from "./content";
 import { PayDemo, ExamDemo } from "./demos";
 import Motion from "./motion";
 import Name from "./name";
+import Picture from "./picture";
 import Pile from "./pile";
 
 export default function Home() {
@@ -24,8 +25,8 @@ export default function Home() {
             <Name word="Oluwanifemi" className="first" />
             <Name word="Latunde" className="last" />
           </h1>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/me.webp" width={1052} height={1700} alt="Oluwanifemi smiling with arms folded, in a black dress with lace sleeves" />
+          {/* The portrait is sized by the height of the screen */}
+          <Picture name="me" priority sizes="(max-width: 820px) 42vh, 60vh" alt="Oluwanifemi smiling with arms folded, in a black dress with lace sleeves" />
           <div className="intro">
             <p>Full-stack software engineer in Lagos. I build web apps, and the systems that keep them honest.</p>
             <div className="controls">
@@ -37,8 +38,7 @@ export default function Home() {
 
         <section className="about band">
           <figure data-reveal>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/about.webp" width={1200} height={1350} alt="Oluwanifemi grinning in sunglasses and headphones, with a city behind" loading="lazy" />
+            <Picture name="about" sizes="(max-width: 820px) 92vw, 48vw" alt="Oluwanifemi grinning in sunglasses and headphones, with a city behind" />
           </figure>
           <div data-reveal>
             <h2>About me</h2>
@@ -89,8 +89,7 @@ export default function Home() {
           <div>
             {projects.map((project) => (
               <a href={project.href} key={project.name} target="_blank" rel="noreferrer" data-reveal>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <span className="frame"><img src={project.image} alt={project.alt} loading="lazy" /></span>
+                <span className="frame"><Picture name={project.image} alt={project.alt} sizes="(max-width: 520px) 92vw, 45vw" /></span>
                 <h3>{project.name}</h3>
                 <p>{project.text}</p>
               </a>

@@ -1,0 +1,50 @@
+{
+  "about": {
+    "width": 1200,
+    "height": 1350,
+    "src": "/img/about-720.f82bc7d6.webp",
+    "avif": "/img/about-480.e131eea9.avif 480w, /img/about-720.c5ddc5f3.avif 720w, /img/about-1080.84520756.avif 1080w"
+  },
+  "authwiki": {
+    "width": 726,
+    "height": 496,
+    "src": "/img/authwiki-720.6a418119.webp",
+    "avif": "/img/authwiki-480.aec28f9c.avif 480w, /img/authwiki-720.5e95e934.avif 720w, /img/authwiki-726.39910055.avif 726w"
+  },
+  "bookstack": {
+    "width": 1920,
+    "height": 1200,
+    "src": "/img/bookstack-720.acb3428d.webp",
+    "avif": "/img/bookstack-480.78036859.avif 480w, /img/bookstack-720.c6d9efbb.avif 720w, /img/bookstack-1080.10b06bc9.avif 1080w"
+  },
+  "celestial": {
+    "width": 1280,
+    "height": 720,
+    "src": "/img/celestial-720.9d365dea.webp",
+    "avif": "/img/celestial-480.f2d677de.avif 480w, /img/celestial-720.947c314f.avif 720w, /img/celestial-1080.aa3fef34.avif 1080w"
+  },
+  "farstcart": {
+    "width": 1000,
+    "height": 512,
+    "src": "/img/farstcart-720.190fdfad.webp",
+    "avif": "/img/farstcart-480.9df7fddb.avif 480w, /img/farstcart-720.79808169.avif 720w, /img/farstcart-1000.ba9e92b6.avif 1000w"
+  },
+  "festa": {
+    "width": 1600,
+    "height": 900,
+    "src": "/img/festa-720.6d46013e.webp",
+    "avif": "/img/festa-480.6c511cf0.avif 480w, /img/festa-720.8f8b3f5d.avif 720w, /img/festa-1080.1b1b4324.avif 1080w"
+  },
+  "me": {
+    "width": 1052,
+    "height": 1700,
+    "src": "/img/me-720.49c1403f.webp",
+    "avif": "/img/me-480.7738eed8.avif 480w, /img/me-720.7321b374.avif 720w, /img/me-1052.c1876187.avif 1052w"
+  },
+  "wabisabi": {
+    "width": 1000,
+    "height": 563,
+    "src": "/img/wabisabi-720.7f9bfade.webp",
+    "avif": "/img/wabisabi-480.05161ea4.avif 480w, /img/wabisabi-720.6d4db0b9.avif 720w, /img/wabisabi-1000.4f163e9c.avif 1000w"
+  }
+}
