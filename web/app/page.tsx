@@ -12,7 +12,7 @@ export default function Home() {
       <header className="bar">
         <a href="#top">Oluwanifemi</a>
         <nav aria-label="Sections">
-          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </nav>
@@ -29,7 +29,7 @@ export default function Home() {
           <div className="intro">
             <p>Full-stack software engineer in Lagos. I build web apps, and the systems that keep them honest.</p>
             <div className="controls">
-              <a className="button" href="#work">See my work</a>
+              <a className="button" href="#experience">See my work</a>
               <a className="button plain" href={links.cv} download>Download CV</a>
             </div>
           </div>
@@ -47,7 +47,8 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="work" id="work">
+        <section className="work" id="experience">
+          <h2 className="title" data-reveal>Experience</h2>
           <article className="job pay band">
             <div data-reveal>
               <h2>Payments that only happen once</h2>
