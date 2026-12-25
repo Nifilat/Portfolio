@@ -1,0 +1,15 @@
+<!doctype html>
+<!-- Netlify reads this file at deploy time to register the contact form. Keep the fields in step with app/contact.tsx. -->
+<html lang="en">
+  <head><meta charset="utf-8" /><meta name="robots" content="noindex" /><title>Contact form</title></head>
+  <body>
+    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="company" hidden>
+      <input type="hidden" name="form-name" value="contact" />
+      <input type="hidden" name="subject" value="New message from your portfolio" />
+      <input name="company" />
+      <input name="name" />
+      <input type="email" name="email" />
+      <textarea name="message"></textarea>
+    </form>
+  </body>
+</html>

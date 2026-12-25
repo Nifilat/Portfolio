@@ -13,18 +13,13 @@ export default function Contact() {
     const form = event.currentTarget;
     setState("sending");
     try {
-      // Same EmailJS service as the previous site. These ids are public by design.
-      const response = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
+      // Netlify only accepts posts to a static page, so the form is also declared in public/__forms.html.
+      const response = await fetch("/__forms.html", {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          service_id: "service_q5amvka",
-          template_id: "template_p9cnh8c",
-          user_id: "TF-tECVX1YmMHFdG8",
-          template_params: Object.fromEntries(new FormData(form)),
-        }),
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString(),
       });
-      if (!response.ok) throw new Error(`EmailJS returned ${response.status}`);
+      if (!response.ok) throw new Error(`Netlify returned ${response.status}`);
       form.reset();
       setState("sent");
     } catch {
@@ -33,10 +28,14 @@ export default function Contact() {
   }
 
   return (
-    <form onSubmit={send} data-reveal>
-      <label>Your name<input name="user_name" autoComplete="name" required /></label>
-      <label>Your email<input name="user_email" type="email" autoComplete="email" required /></label>
-      <label>Message<textarea name="user_project" rows={3} required /></label>
+    <form name="contact" onSubmit={send} data-reveal>
+      <input type="hidden" name="form-name" value="contact" />
+      <input type="hidden" name="subject" value="New message from your portfolio" />
+      {/* Bots fill this in; people never see it */}
+      <div hidden><input name="company" tabIndex={-1} autoComplete="off" /></div>
+      <label>Your name<input name="name" autoComplete="name" required /></label>
+      <label>Your email<input name="email" type="email" autoComplete="email" required /></label>
+      <label>Message<textarea name="message" rows={3} required /></label>
       <button type="submit" disabled={state === "sending"}>{state === "sending" ? "Sending…" : "Send message"}</button>
       <p role="status">
         {state === "sent" && "Sent. Thank you, I'll reply by email."}
