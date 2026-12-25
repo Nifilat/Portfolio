@@ -1,5 +1,5 @@
 export const links = {
-  email: "latunde.nifemi2016@gmail.com",
+  email: "oluwanifemi.latunde@gmail.com",
   github: "https://github.com/Nifilat",
   linkedin: "https://www.linkedin.com/in/latunde-oluwanifemi-/",
   cv: "/Oluwanifemi_Latunde_CV.pdf",
