@@ -1,0 +1,1 @@
+{"name":"portfolio","private":true,"scripts":{"dev":"next dev","build":"next build"},"dependencies":{"matter-js":"^0.20.0","next":"^16.5.3","react":"^19.3.1","react-dom":"^19.3.1"},"devDependencies":{"@types/matter-js":"^0.20.2","@types/node":"^26.6.12","@types/react":"^19.3.4","typescript":"^7.1.2"}}
