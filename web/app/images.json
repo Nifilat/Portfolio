@@ -13,9 +13,9 @@
   },
   "bookstack": {
     "width": 1920,
-    "height": 1200,
-    "src": "/img/bookstack-720.acb3428d.webp",
-    "avif": "/img/bookstack-480.78036859.avif 480w, /img/bookstack-720.c6d9efbb.avif 720w, /img/bookstack-1080.10b06bc9.avif 1080w"
+    "height": 1080,
+    "src": "/img/bookstack-720.b7becffc.webp",
+    "avif": "/img/bookstack-480.bffc1d85.avif 480w, /img/bookstack-720.fc7ee475.avif 720w, /img/bookstack-1080.d048a6db.avif 1080w"
   },
   "celestial": {
     "width": 1280,
