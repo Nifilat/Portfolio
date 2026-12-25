@@ -1,0 +1,23 @@
+[build]
+  base = "web"
+  command = "npm run build"
+  publish = "out"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Links to the old site that may already be shared
+[[redirects]]
+  from = "/assets/CV/Oluwanifemi_Latunde_CV.pdf"
+  to = "/Oluwanifemi_Latunde_CV.pdf"
+  status = 301
+
+[[redirects]]
+  from = "/projects.html"
+  to = "/#projects"
+  status = 301
+
+[[redirects]]
+  from = "/projects"
+  to = "/#projects"
+  status = 301
