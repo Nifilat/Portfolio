@@ -28,6 +28,7 @@ export const edutech = [
 
 export const projects = [
   { name: "BookStack", href: "https://bookstack-cyan.vercel.app/", image: "/bookstack.jpg", alt: "BookStack home page showing a row of mystery book covers", text: "Recommends books based on what you like to read. I built the React frontend and the Django API." },
+  { name: "Celestial", href: "https://uptick-movie.vercel.app/", image: "/celestial.webp", alt: "Celestial home page showing a featured title above a row of posters", text: "Find films, series and anime, and save the ones you want to watch. I built it on my own in React." },
   { name: "Festa", href: "https://festa-frontend.vercel.app/", image: "/festa.jpg", alt: "Festa event page on a phone beside the Festa logo", text: "Brings dance music events into one place. I built more than 20 features and cut mobile load time by 30%." },
   { name: "FarstCart", href: "https://farstcartapp.vercel.app/", image: "/farstcart.webp", alt: "FarstCart home page with the words Shop Easy, Shop Better", text: "Groceries from several stores in one delivery. I worked on the Next.js frontend with a team across countries." },
   { name: "Wabi Sabi", href: "https://wabi-sabi.vercel.app/", image: "/wabisabi.webp", alt: "Wabi Sabi app on a phone beside its tree logo", text: "A place to write down and share memories. Our team shipped it in three months." },
