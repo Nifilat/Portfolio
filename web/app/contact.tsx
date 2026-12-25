@@ -12,12 +12,15 @@ export default function Contact() {
     event.preventDefault();
     const form = event.currentTarget;
     setState("sending");
+    const data = new FormData(form);
+    // Becomes the subject of the notification email
+    data.set("subject", `${String(data.get("name")).trim()} sent you a message from your portfolio`);
     try {
       // Netlify only accepts posts to a static page, so the form is also declared in public/__forms.html.
       const response = await fetch("/__forms.html", {
         method: "POST",
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams(new FormData(form) as unknown as Record<string, string>).toString(),
+        body: new URLSearchParams(data as unknown as Record<string, string>).toString(),
       });
       if (!response.ok) throw new Error(`Netlify returned ${response.status}`);
       form.reset();
