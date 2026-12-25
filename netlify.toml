@@ -21,3 +21,14 @@
   from = "/projects"
   to = "/#projects"
   status = 301
+
+# These names change whenever the file does, so browsers can keep them for good
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/_next/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
